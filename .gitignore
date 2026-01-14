@@ -1,0 +1,19 @@
+# Build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+.vscode/ipch/
+.vscode/.browse.vc.db
+.vscode/.staticwebassets.runtime.json
+*.bin
+*.elf
+*.hex
+
+# Temp files
+*~
+*.swp
+*.tmp
+
+# Mac files
+.DS_Store
