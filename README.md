@@ -32,10 +32,28 @@ Este proyecto permite leer datos de un sensor de TVOC (Winsen ZE40B-TVOC) utiliz
 Puedes encontrar la hoja de datos del sensor en la carpeta `doc/`:
 - [ZE40B-TVOC Datasheet](doc/ze40b-tvoc%20(1).pdf)
 
-## Licencia
-Este proyecto está bajo la licencia **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. Puedes ver el texto completo en el archivo [LICENSE](LICENSE).
 
----
+## Licenciamiento propuesto — en revisión
 
-### Descargo de Responsabilidad / Disclaimer
-Este código se ofrece 'tal cual', sin garantías de ningún tipo, expresas o implícitas. El autor, Alejandro Rebolledo (arebolledo@udd.cl), no se hace responsable de ningún daño, pérdida de datos o mal funcionamiento derivado del uso de este software. El usuario utiliza este código bajo su propio riesgo.
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
+
+El archivo [`LICENSE`](LICENSE) existente (CC BY-NC-SA 4.0) no se modifica y sigue
+vigente mientras la revisión no concluya.
+
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
+
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
